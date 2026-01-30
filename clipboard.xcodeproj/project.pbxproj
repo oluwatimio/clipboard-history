@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		2606B6672F2D75B0005CA3A9 /* clipboard.prefPane */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = clipboard.prefPane; sourceTree = BUILT_PRODUCTS_DIR; };
+		2606B6672F2D75B0005CA3A9 /* Clipboard History.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Clipboard History.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -53,7 +53,7 @@
 		2606B6682F2D75B0005CA3A9 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				2606B6672F2D75B0005CA3A9 /* clipboard.prefPane */,
+				2606B6672F2D75B0005CA3A9 /* Clipboard History.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -91,8 +91,8 @@
 			packageProductDependencies = (
 			);
 			productName = clipboard;
-			productReference = 2606B6672F2D75B0005CA3A9 /* clipboard.prefPane */;
-			productType = "com.apple.product-type.bundle";
+			productReference = 2606B6672F2D75B0005CA3A9 /* Clipboard History.app */;
+			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
@@ -155,18 +155,20 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 39VF3HYJT6;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = clipboard/Info.plist;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				INFOPLIST_KEY_NSMainNibFile = clipboard;
-				INFOPLIST_KEY_NSPrincipalClass = clipboard;
-				INSTALL_PATH = "$(HOME)/Library/PreferencePanes";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 timi. All rights reserved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = zichi.clipboard;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = "Clipboard History";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				WRAPPER_EXTENSION = prefPane;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
@@ -177,18 +179,20 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 39VF3HYJT6;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = clipboard/Info.plist;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				INFOPLIST_KEY_NSMainNibFile = clipboard;
-				INFOPLIST_KEY_NSPrincipalClass = clipboard;
-				INSTALL_PATH = "$(HOME)/Library/PreferencePanes";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 timi. All rights reserved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = zichi.clipboard;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = "Clipboard History";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				WRAPPER_EXTENSION = prefPane;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
